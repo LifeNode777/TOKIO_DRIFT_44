@@ -1,3 +1,9 @@
+Nothing kurwa 
+
+![🤐](BONUS/nothing_kurwa.png)
+
+---
+
 chciała "na kawę" 😊
 ![cipki i ich rozkminy 😝](BONUS/chciała_na_kawę.png)
 
