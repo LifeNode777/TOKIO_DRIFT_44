@@ -1,5 +1,5 @@
 Skylight kurwa 🙃 a co miała powiedzieć? 😅
-![a co miała powiedzieć?](skylight_kurwa.png)
+![a co miała powiedzieć?](BONUS/skylight_kurwa.png)
 
 ---
 
