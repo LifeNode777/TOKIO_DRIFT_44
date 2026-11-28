@@ -1,11 +1,5 @@
-Nothing kurwa 
-
-![🤐](BONUS/nothing_kurwa.png)
-
----
-
-chciała "na kawę" 😊
-![cipki i ich rozkminy 😝](BONUS/chciała_na_kawę.png)
+Skylight kurwa 🙃 a co miała powiedzieć? 😅
+![a co miała powiedzieć?](skylight_kurwa.png)
 
 ---
 
