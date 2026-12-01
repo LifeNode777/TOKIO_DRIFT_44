@@ -1,3 +1,8 @@
+HO HO HO 🎅🏼
+![BABCIA-MRÖZ_MIKOŁAJKA_AND_KOLEŻANKI](BABCIA-MRÖZ_MIKOŁAJKA_AND_KOLEŻANKI.png)
+
+---
+
 Skylight kurwa 🙃 a co miała powiedzieć? 😅
 ![a co miała powiedzieć?](BONUS/skylight_kurwa.png)
 
