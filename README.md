@@ -1,10 +1,11 @@
-HO HO HO 🎅🏼
-![BABCIA-MRÖZ_MIKOŁAJKA_AND_KOLEŻANKI](BABCIA-MRÖZ_MIKOŁAJKA_AND_KOLEŻANKI.png)
+May God reward you with your friends 😇
+![Galactic_Pussies_Club_Christmas_Card](Galactic_Pussies_Club_Christmas_Card.png)
+MERRY KURWA CHRISTMAS
 
 ---
 
-Skylight kurwa 🙃 a co miała powiedzieć? 😅
-![a co miała powiedzieć?](BONUS/skylight_kurwa.png)
+HO HO HO 🎅🏼
+![BABCIA-MRÖZ_MIKOŁAJKA_AND_KOLEŻANKI](BABCIA-MRÖZ_MIKOŁAJKA_AND_KOLEŻANKI.png)
 
 ---
 
