@@ -1,8 +1,18 @@
-Full issues of the comic in PDF format.
+# TOKIO DRIFT ’44 — PDF Library
 
-The first four are in Polish, the rest in English.
+## Main Series
 
-Issue 5 is coming
+- Issue 1–4 — complete editions in Polish.
+- Issue 5 — first 9 pages available in English. Work in progress.
+
+## Special Editions
+
+- **POWOLNIAK SPECIAL** — first 4 pages available.
+- **PRISM SPECIAL — THE MORNING AFTER** — complete standalone story, 8 pages.
+
+---
+
+*Same bodies. Different trajectories.*
 
 ☄️
 
