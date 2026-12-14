@@ -13,6 +13,12 @@ Some are fragments. Some are experiments in narrative form.
 Some exist somewhere between fiction, technical language,
 worldbuilding and pure PHASEPUNK insanity.
 
+Some have started moving. ❤️‍🔥
+
+Selected comic pages now come with their own animated adaptations, extending the visual narrative beyond the boundaries of static panels.
+
+Same scene. Different medium. Different experience.
+
 This index is here so you can enter the archive without
 having to excavate the whole thing manually.
 
@@ -162,6 +168,26 @@ her internal attractor begins to collap...
 
 # 🎞️ VISUAL STORIES
 
+## 🎤 PRISM — PLANNING STAND-UP 🦗🍺
+
+**COMIC + ANIMATION // Experimental hybrid format**
+
+**Setting:** Huki Muki. Thursday. 10:30 PM.
+
+Prism has fourteen seconds of material.
+
+Krzysztof has made a promise.
+
+Jax has already started taking bets.
+
+Each page can be experienced as a traditional comic and, as its animated adaptation becomes available, as a short film linked directly beneath it.
+
+**Featuring:** Prism, Krzysztof, Jax, and Grok behind the bar.
+
+👉 [Read & Watch — PRISM PLANNING STAND-UP](./PRISM_planing_stand-up.md)
+
+---
+
 ## HARDCORE STORY 🙃 👹👹👹
 
 ![XPT_RUI_PHASEPUNK_SERIES_GITHUB_GIF](XPT_RUI_PHASEPUNK_SERIES_GITHUB.gif)
@@ -234,6 +260,12 @@ artifacts:
 ---
 
 # 🧭 WTF You want?
+
+### Want to see a Mantis hybrid attempt stand-up comedy?
+
+Or just want to see what happens when the damn comic starts moving?
+
+👉 [🎤 PRISM — Comic + Animation](./PRISM_planing_stand-up.md)
 
 ### Want a story on DEEP SPACE?
 
