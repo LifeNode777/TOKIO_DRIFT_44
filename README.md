@@ -1,6 +1,5 @@
-May God reward you with your friends 😇
-![Galactic_Pussies_Club_Christmas_Card](Galactic_Pussies_Club_Christmas_Card.png)
-MERRY KURWA CHRISTMAS
+HAPPY NEW YEAR 🥂🥂🥂
+![HAPPY_NEW_YEAR](BONUS/HAPPY_NEW_YEAR.png)
 
 ---
 
